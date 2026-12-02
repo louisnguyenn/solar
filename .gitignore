@@ -1,0 +1,10 @@
+# Local Python environment and generated files
+.venv/
+__pycache__/
+*.pyc
+
+# Local clone of the upstream robot models
+/mujoco_menagerie/
+
+# Local credentials for future integrations
+.env
